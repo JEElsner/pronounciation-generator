@@ -1,0 +1,258 @@
+{
+    "a\u026a": {
+        "respelling": "eye",
+        "arpabet": "AY"
+    },
+    "a\u026a\u0259r": {
+        "respelling": "ire",
+        "arpabet": null
+    },
+    "a\u028a": {
+        "respelling": "ow",
+        "arpabet": "AW"
+    },
+    "a\u028a\u0259r": {
+        "respelling": "our",
+        "arpabet": null
+    },
+    "b": {
+        "respelling": "b",
+        "arpabet": "B"
+    },
+    "d": {
+        "respelling": "d",
+        "arpabet": "D"
+    },
+    "d\u0292": {
+        "respelling": "j",
+        "arpabet": "JH"
+    },
+    "e\u026a": {
+        "respelling": "ay",
+        "arpabet": "EY"
+    },
+    "f": {
+        "respelling": "f",
+        "arpabet": "F"
+    },
+    "h": {
+        "respelling": "h",
+        "arpabet": "HH"
+    },
+    "hw": {
+        "respelling": "wh",
+        "arpabet": null
+    },
+    "i": {
+        "respelling": "ee",
+        "arpabet": "IY"
+    },
+    "i\u02d0": {
+        "respelling": "ee",
+        "arpabet": null
+    },
+    "j": {
+        "respelling": "y",
+        "arpabet": "Y"
+    },
+    "ju": {
+        "respelling": "ew",
+        "arpabet": null
+    },
+    "ju\u02d0": {
+        "respelling": "ew",
+        "arpabet": null
+    },
+    "j\u028a\u0259r": {
+        "respelling": "ure",
+        "arpabet": null
+    },
+    "k": {
+        "respelling": "k",
+        "arpabet": "K"
+    },
+    "l": {
+        "respelling": "l",
+        "arpabet": "L"
+    },
+    "m": {
+        "respelling": "m",
+        "arpabet": "M"
+    },
+    "n": {
+        "respelling": "n",
+        "arpabet": "N"
+    },
+    "o\u028a": {
+        "respelling": "oh",
+        "arpabet": "OW"
+    },
+    "p": {
+        "respelling": "p",
+        "arpabet": "P"
+    },
+    "r": {
+        "respelling": "r",
+        "arpabet": null
+    },
+    "s": {
+        "respelling": "s",
+        "arpabet": "S"
+    },
+    "t": {
+        "respelling": "t",
+        "arpabet": "T"
+    },
+    "t\u0283": {
+        "respelling": "ch",
+        "arpabet": "CH"
+    },
+    "u": {
+        "respelling": "oo",
+        "arpabet": "UW"
+    },
+    "u\u02d0": {
+        "respelling": "oo",
+        "arpabet": null
+    },
+    "v": {
+        "respelling": "v",
+        "arpabet": "V"
+    },
+    "w": {
+        "respelling": "w",
+        "arpabet": "W"
+    },
+    "x": {
+        "respelling": "kh",
+        "arpabet": null
+    },
+    "z": {
+        "respelling": "z",
+        "arpabet": "Z"
+    },
+    "\u00e6": {
+        "respelling": "a",
+        "arpabet": "AE"
+    },
+    "\u00e6r": {
+        "respelling": "arr",
+        "arpabet": null
+    },
+    "\u00f0": {
+        "respelling": "dh",
+        "arpabet": "DH"
+    },
+    "\u014b": {
+        "respelling": "ng",
+        "arpabet": "NG"
+    },
+    "\u014bk": {
+        "respelling": "nk",
+        "arpabet": null
+    },
+    "\u0251\u02d0": {
+        "respelling": "ah",
+        "arpabet": null
+    },
+    "\u0251\u02d0r": {
+        "respelling": "ar",
+        "arpabet": null
+    },
+    "\u0252": {
+        "respelling": "o",
+        "arpabet": null
+    },
+    "\u0252r": {
+        "respelling": "orr",
+        "arpabet": null
+    },
+    "\u0254\u026a": {
+        "respelling": "oy",
+        "arpabet": "OY"
+    },
+    "\u0254\u026a\u0259r": {
+        "respelling": "oir",
+        "arpabet": null
+    },
+    "\u0254\u02d0": {
+        "respelling": "aw",
+        "arpabet": null
+    },
+    "\u0254\u02d0r": {
+        "respelling": "or",
+        "arpabet": null
+    },
+    "\u0259": {
+        "respelling": "\u0259",
+        "arpabet": "AX"
+    },
+    "\u0259r": {
+        "respelling": "\u0259r",
+        "arpabet": null
+    },
+    "\u025b": {
+        "respelling": "e",
+        "arpabet": "EH"
+    },
+    "\u025br": {
+        "respelling": "err",
+        "arpabet": null
+    },
+    "\u025b\u0259r": {
+        "respelling": "air",
+        "arpabet": null
+    },
+    "\u025c\u02d0r": {
+        "respelling": "ur",
+        "arpabet": null
+    },
+    "\u0261": {
+        "respelling": "g",
+        "arpabet": "G"
+    },
+    "\u026a": {
+        "respelling": "i",
+        "arpabet": "IH"
+    },
+    "\u026ar": {
+        "respelling": "irr",
+        "arpabet": null
+    },
+    "\u026a\u0259r": {
+        "respelling": "eer",
+        "arpabet": null
+    },
+    "\u0283": {
+        "respelling": "sh",
+        "arpabet": "SH"
+    },
+    "\u028a": {
+        "respelling": "uu",
+        "arpabet": "UH"
+    },
+    "\u028ar": {
+        "respelling": "uurr",
+        "arpabet": null
+    },
+    "\u028a\u0259r": {
+        "respelling": "oor",
+        "arpabet": null
+    },
+    "\u028c": {
+        "respelling": "u",
+        "arpabet": "AH"
+    },
+    "\u028cr": {
+        "respelling": "urr",
+        "arpabet": null
+    },
+    "\u0292": {
+        "respelling": "zh",
+        "arpabet": "ZH"
+    },
+    "\u03b8": {
+        "respelling": "th",
+        "arpabet": "TH"
+    }
+}
