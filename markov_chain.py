@@ -1,4 +1,4 @@
-from typing import TypeVar, Generic, Dict, Sequence, Iterable
+from typing import TypeVar, Generic, Dict, Sequence, Iterable, Tuple, List
 
 import itertools
 
@@ -10,10 +10,8 @@ rng = np.random.default_rng()
 
 D = TypeVar('D')
 
-class Node(Generic[D]):
-    def __init__(self, data: D):
-        self.data = data
-
+class EdgeDict(Generic[D]):
+    def __init__(self):
         self.out: Dict[D, int] = dict()
         self.n_out = 0
 
@@ -38,24 +36,30 @@ class Node(Generic[D]):
 
 class MarkovChain(Generic[D]):
     def __init__(self,  start_token: D = 'START', stop_token='\n', ngram=1):
-        self.nodes: Dict[D, Node[D]] = {start_token: Node(start_token)}
+        self.nodes: Dict[Tuple[D], EdgeDict[D]] = {(start_token, ): EdgeDict()}
         self.start_token = start_token
         self.stop_token = stop_token
         self.ngram = ngram
 
     def add_pair(self, d1, d2, n=1):
-        n1 = self.nodes.get(d1, Node(d1))
+        n1 = self.nodes.get(d1, EdgeDict())
         n1.add_link(d2, n)
         self.nodes[d1] = n1
         
     def add_sequence(self, seq: Sequence[D]):
-        self.add_pair(self.start_token, seq[0])
+        prev = (self.start_token, )
 
-        for d1, d2 in zip(seq[:-1], seq[1:]):
-            self.add_pair(d1,  d2)
+        while len(prev) < self.ngram and len(prev) < len(seq):
+            token = seq[len(prev)]
+            self.add_pair(prev, token)
+            prev = prev + (token, )
+
+        for token in seq[self.ngram:]:
+            self.add_pair(prev, token)
+            prev = prev[1:] + (token, )
 
         if self.stop_token:
-            self.add_pair(seq[-1], self.stop_token)
+            self.add_pair(prev, self.stop_token)
             
     def fit(self, sequences: Iterable[Sequence[D]]):
         if hasattr(sequences, '__len__'):
@@ -68,14 +72,14 @@ class MarkovChain(Generic[D]):
             self.add_sequence(seq)
             
     def predict_one(self):
-        prediction = list()
+        prediction: List[D] = [self.start_token]
 
-        token = self.nodes[self.start_token].predict()
+        token = self.nodes[tuple(prediction)].predict() # type: ignore
         while token != self.stop_token:
             prediction.append(token)
-            token = self.nodes[token].predict()
+            token = self.nodes[tuple(prediction[-self.ngram:])].predict() # type: ignore
             
-        return prediction
+        return prediction[1:]
     
     def predict(self, n=1):
         return [self.predict_one() for i in range(n)]
