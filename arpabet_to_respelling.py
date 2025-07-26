@@ -5,7 +5,7 @@ import json
 with open('./data/arpabet-to-respelling.json', mode='r') as f:
     lookup = json.load(f)
 
-def translate(seq: List[str]) -> List[str]:
+def translate(seq: List[str], stress_no=False) -> List[str]:
     res = list()
 
     for s in seq:
@@ -14,6 +14,9 @@ def translate(seq: List[str]) -> List[str]:
                 res.append(lookup[s[:-1]].upper())
             else:
                 res.append(lookup[s[:-1]])
+                
+            if stress_no:
+                res[-1] += f"({s[-1]})"
         else:
             res.append(lookup[s])
 
